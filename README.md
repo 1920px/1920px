@@ -1,16 +1,33 @@
-### Hi, I'm Zhain
+<div align="center">
 
-I run [ERIS](https://eris.my.id), a remote tech service based in Indonesia.
+<img src="./banner.svg" alt="Hi, I'm Zhain — ERIS remote tech services" width="100%"/>
 
-**What I do**
-- WordPress setup & maintenance (since 2022)
-- VPS setup and management with aaPanel
-- Remote Windows reinstall & Microsoft Office installation
-- Hermes Agent installation on your VPS
-- Remote troubleshooting
+<br/>
 
-**Contact**
-- Website: [eris.my.id](https://eris.my.id)
-- Telegram: [@zhenisme](https://t.me/zhenisme)
+<a href="https://eris.my.id"><img src="https://img.shields.io/badge/Website-eris.my.id-ea580c?style=for-the-badge" alt="Website eris.my.id"/></a>
+<a href="https://t.me/zhenisme"><img src="https://img.shields.io/badge/Telegram-%40zhenisme-229ed9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram @zhenisme"/></a>
+<a href="https://discord.com/users/331658255736504321"><img src="https://img.shields.io/badge/Discord-%401920px-5865f2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord @1920px"/></a>
+
+</div>
+
+### What I do
+
+|  |  |
+| :--- | :--- |
+| 🟠 **WordPress**<br/>Setup & maintenance since 2022 | 🖥️ **VPS Setup**<br/>Setup & management with aaPanel |
+| 🪟 **Windows & Office**<br/>Remote reinstall & installation | 🤖 **Hermes Agent**<br/>Installation on your VPS |
+
+🔧 **Remote troubleshooting** — stuck with something? Message me and we'll sort it out remotely.
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/WordPress-21759b?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress"/>
+<img src="https://img.shields.io/badge/aaPanel-16a34a?style=flat-square" alt="aaPanel"/>
+<img src="https://img.shields.io/badge/VPS-0284c7?style=flat-square" alt="VPS"/>
+<img src="https://img.shields.io/badge/Windows-0078d4?style=flat-square&logo=windows&logoColor=white" alt="Windows"/>
+<img src="https://img.shields.io/badge/Office-d83b01?style=flat-square&logo=microsoftoffice&logoColor=white" alt="Office"/>
+<img src="https://img.shields.io/badge/Remote%20Support-7c3aed?style=flat-square" alt="Remote Support"/>
+
+</div>
 
 <!-- EsterElisabethSianipar -->
