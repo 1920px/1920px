@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi, I'm Zhain
 
-<!--
-**1920px/1920px** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I run [ERIS](https://eris.my.id), a remote tech service based in Indonesia.
 
-Here are some ideas to get you started:
+**What I do**
+- WordPress setup & maintenance (since 2022)
+- VPS setup and management with aaPanel
+- Remote Windows reinstall & Microsoft Office installation
+- Hermes Agent installation on your VPS
+- Remote troubleshooting
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Contact**
+- Website: [eris.my.id](https://eris.my.id)
+- Telegram: [@zhenisme](https://t.me/zhenisme)
+
+<!-- EsterElisabethSianipar -->
