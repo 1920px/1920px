@@ -12,16 +12,12 @@
 
 <h3 align="center">What I do</h3>
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top" align="center">🟠 <strong>WordPress</strong><br/>Setup &amp; maintenance since 2022</td>
-    <td width="50%" valign="top" align="center">🖥️ <strong>VPS Setup</strong><br/>Setup &amp; management with aaPanel</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">🪟 <strong>Windows &amp; Office</strong><br/>Remote reinstall &amp; installation</td>
-    <td width="50%" valign="top" align="center">🤖 <strong>Hermes Agent</strong><br/>Installation on your VPS</td>
-  </tr>
-</table>
+<div align="center">
+<img src="./card-wordpress.svg" alt="WordPress — Setup & maintenance since 2022" width="420"/>
+<img src="./card-vps.svg" alt="VPS Setup — Setup & management with aaPanel" width="420"/>
+<img src="./card-windows.svg" alt="Windows & Office — Remote reinstall & installation" width="420"/>
+<img src="./card-hermes.svg" alt="Hermes Agent — Installation on your VPS" width="420"/>
+</div>
 
 <p align="center">🔧 <strong>Remote troubleshooting</strong> — stuck with something? Message me and we'll sort it out remotely.</p>
 
