@@ -14,12 +14,12 @@
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">🟠 <strong>WordPress</strong><br/>Setup &amp; maintenance since 2022</td>
-    <td width="50%" valign="top">🖥️ <strong>VPS Setup</strong><br/>Setup &amp; management with aaPanel</td>
+    <td width="50%" valign="top" align="center">🟠 <strong>WordPress</strong><br/>Setup &amp; maintenance since 2022</td>
+    <td width="50%" valign="top" align="center">🖥️ <strong>VPS Setup</strong><br/>Setup &amp; management with aaPanel</td>
   </tr>
   <tr>
-    <td width="50%" valign="top">🪟 <strong>Windows &amp; Office</strong><br/>Remote reinstall &amp; installation</td>
-    <td width="50%" valign="top">🤖 <strong>Hermes Agent</strong><br/>Installation on your VPS</td>
+    <td width="50%" valign="top" align="center">🪟 <strong>Windows &amp; Office</strong><br/>Remote reinstall &amp; installation</td>
+    <td width="50%" valign="top" align="center">🤖 <strong>Hermes Agent</strong><br/>Installation on your VPS</td>
   </tr>
 </table>
 
